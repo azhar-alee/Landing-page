@@ -6,7 +6,32 @@ export default function Footer() {
       {/* Top Section - Contact Info */}
       <div className="border-b border-gray-700/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+           {/* <h2 className="text-white text-9xl font-bold">inferfi</h2> */}
+        {/* SVG Image Container */}
+        <div className="relative w-full flex items-center justify-center px-4">
+          <div className="h-48 md:h-64 lg:h-72 w-full max-w-7xl relative">
+            {/* SVG with color overlay effect */}
+            <img 
+              src="/images/inferifi-footer.svg" 
+              alt="InferFi Logo" 
+              className="h-full w-full object-contain mb-4 transition-all duration-500 group-hover:opacity-0" 
+            />
+            
+            {/* Colored SVG overlay (appears on hover) */}
+            {/* <img 
+              src="/images/inferifi-footer.svg" 
+              alt="InferFi Logo" 
+              className="h-full w-full object-contain mb-4 absolute inset-0 opacity-0 transition-all duration-500 group-hover:opacity-100"
+              style={{
+                filter: 'invert(48%) sepia(79%) saturate(2476%) hue-rotate(220deg) brightness(100%) contrast(119%)'
+              }}
+            /> */}
+          </div>
+        </div>
+
+
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+           
             {/* Call Us */}
             <div className="flex items-center gap-3">
               <span className="text-indigo-400 text-sm font-medium uppercase tracking-wider">

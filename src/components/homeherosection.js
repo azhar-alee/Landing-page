@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { PlayCircle, ArrowUpRight, CirclePlay } from "lucide-react";
 export default function HomeHeroSection() {
   return (
-    <div className='relative overflow-hidden min-h-[calc(100vh-90px)] flex items-center justify-center '>
+    <div className='relative overflow-visible min-h-[calc(100vh)] flex items-center justify-center '>
       <div className="">
         <ShaderBackground />
       </div>

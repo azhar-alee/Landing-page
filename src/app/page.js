@@ -10,6 +10,7 @@ import OurWork from "@/components/ourwork";
 import OurClient from "@/components/ourclient";
 import Footer from "@/components/footer";
 
+import TextGradientAbout from "@/components/textgradientabout";
 
 
 export default function Home() {
@@ -18,11 +19,12 @@ export default function Home() {
       <div>      
       <Navbar />
       <HomeHeroSection />
-      <AboutUs />
-      <AboutText />
+      {/* <AboutUs /> */}
+      {/* <AboutText /> */}
+   {/* <TextGradientAbout />
       <OurServices />
       <Ourproducts />
-      <OurWork />
+      <OurWork /> */}
       {/* <OurClient /> */}
 
       {/* <Ourproducts /> */}
